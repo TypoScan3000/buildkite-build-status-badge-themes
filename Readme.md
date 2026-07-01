@@ -37,4 +37,4 @@ You must specify at least the first three colors, but the rest are optional.
 
 ## Contributing
 
-Simply forking this repository, edit [themes.json](themes.json), and sending a pull request.
+Simply fork this repository, edit [themes.json](themes.json), and send a pull request.
